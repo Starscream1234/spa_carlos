@@ -42,12 +42,12 @@ const ServiceCard = ({ image, title, price }) => (
 
 const ServiceTeaser = () => {
     return (
-        <section id="services" style={{ padding: 'var(--spacing-xl) 0' }}>
+        <section id="aspirations" style={{ padding: 'var(--spacing-xl) 0' }}>
             <div className="container">
                 <div className="flex justify-between items-center" style={{ marginBottom: 'var(--spacing-md)' }}>
                     <div>
-                        <h2 style={{ color: 'var(--primary-color)' }}>Popular Treatments</h2>
-                        <p style={{ color: 'var(--text-secondary)' }}>Curated for your complete relaxation.</p>
+                        <h2 style={{ color: 'var(--primary-color)' }}>What We Aspire To</h2>
+                        <p style={{ color: 'var(--text-secondary)', maxWidth: '600px' }}>Leading the beauty industry, we deliver exceptional services and products while empowering professionals worldwide.</p>
                     </div>
                     <button style={{
                         color: 'var(--primary-color)',
@@ -56,7 +56,7 @@ const ServiceTeaser = () => {
                         borderRadius: 'var(--radius-sm)',
                         fontWeight: '600'
                     }}>
-                        View All Services
+                        View Our Brands
                     </button>
                 </div>
 
@@ -64,9 +64,9 @@ const ServiceTeaser = () => {
                     gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
                     gap: 'var(--spacing-md)'
                 }}>
-                    <ServiceCard image={massageImg} title="Hot Stone Massage" price="$120" />
-                    <ServiceCard image={facialImg} title="Radiance Facial" price="$95" />
-                    <ServiceCard image={saunaImg} title="Hydrotherapy Access" price="$45" />
+                    <ServiceCard image={massageImg} title="Spa & Wellness" price="Relaxation" />
+                    <ServiceCard image={saunaImg} title="Professional Supplies" price="Quality" />
+                    <ServiceCard image={facialImg} title="Education & Training" price="Empowerment" />
                 </div>
             </div>
         </section>

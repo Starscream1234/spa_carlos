@@ -40,17 +40,17 @@ const Hero = () => {
                     marginBottom: 'var(--spacing-md)',
                     textShadow: '0 2px 4px rgba(0,0,0,0.3)'
                 }}>
-                    Rediscover Your Inner Calm
+                    Elevating Beauty, Empowering Excellence
                 </h1>
                 <p style={{
                     fontSize: '1.5rem',
                     marginBottom: 'var(--spacing-lg)',
-                    maxWidth: '600px',
+                    maxWidth: '800px',
                     marginLeft: 'auto',
                     marginRight: 'auto',
                     textShadow: '0 1px 2px rgba(0,0,0,0.3)'
                 }}>
-                    Luxury holistic treatments designed to restore balance to your body and mind.
+                    From luxury spas to innovative training academies, we’re redefining beauty standards with every client, every touch, and every service.
                 </p>
                 <button style={{
                     backgroundColor: 'var(--accent-color)',
@@ -66,7 +66,7 @@ const Hero = () => {
                     onMouseOver={(e) => e.target.style.transform = 'translateY(-2px)'}
                     onMouseOut={(e) => e.target.style.transform = 'translateY(0)'}
                 >
-                    Book Your Sanctuary
+                    Explore Our Brands
                 </button>
             </div>
         </section>

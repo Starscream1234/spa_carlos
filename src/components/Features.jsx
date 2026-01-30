@@ -16,12 +16,12 @@ const FeatureCard = ({ icon, title, description }) => (
 
 const Features = () => {
     return (
-        <section style={{ padding: 'var(--spacing-xl) 0', backgroundColor: 'var(--bg-subtle)' }}>
+        <section id="essence" style={{ padding: 'var(--spacing-xl) 0', backgroundColor: 'var(--bg-subtle)' }}>
             <div className="container">
                 <div className="text-center" style={{ marginBottom: 'var(--spacing-lg)' }}>
-                    <h2 style={{ color: 'var(--primary-color)' }}>Why Choose Serenity?</h2>
-                    <p style={{ maxWidth: '600px', margin: '0 auto', color: 'var(--text-secondary)' }}>
-                        We combine ancient healing traditions with modern luxury.
+                    <h2 style={{ color: 'var(--primary-color)' }}>Our Essence</h2>
+                    <p style={{ maxWidth: '800px', margin: '0 auto', color: 'var(--text-secondary)' }}>
+                        Eve Group is a dynamic consortium of beauty enterprises, growing from our first branch in 2020 to a thriving network today.
                     </p>
                 </div>
 
@@ -30,19 +30,19 @@ const Features = () => {
                     gap: 'var(--spacing-md)'
                 }}>
                     <FeatureCard
-                        icon="🌿"
-                        title="Organic Products"
-                        description="We use only the finest 100% organic, cruelty-free botanical products for your skin."
+                        icon="🚀"
+                        title="Dynamic Growth"
+                        description="Founded in 2015, we've rapidly expanded from our first physical branch in 2020 to a leader in the industry."
                     />
                     <FeatureCard
-                        icon="🙌"
-                        title="Expert Therapists"
-                        description="Our certified specialists bring years of experience and intuitive touch to every session."
+                        icon="👩‍🦰"
+                        title="Empowered Workforce"
+                        description="We employ a dedicated workforce of 120 individuals, with an inspiring 119 of them being talented women."
                     />
                     <FeatureCard
-                        icon="🤫"
-                        title="Private Sanctuary"
-                        description="Soundproofed private suites ensure your relaxation is never disturbed."
+                        icon="🤝"
+                        title="Social Impact"
+                        description="Our EveBeauty Empowerment Initiative nurtures young talent, offering hands-on experience and career paths."
                     />
                 </div>
             </div>

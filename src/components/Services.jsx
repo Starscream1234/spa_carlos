@@ -18,7 +18,7 @@ const ServiceItem = ({ name, description, price, duration }) => (
     </div>
 );
 
-const PricingCard = ({ title, price, features, recommended }) => (
+const PricingCard = ({ title, price, features, recommended, buttonText = "View Details" }) => (
     <div style={{
         backgroundColor: recommended ? 'var(--primary-color)' : 'var(--bg-surface)',
         color: recommended ? 'var(--text-light)' : 'var(--text-primary)',
@@ -41,11 +41,11 @@ const PricingCard = ({ title, price, features, recommended }) => (
                 borderRadius: '20px',
                 fontSize: '0.8rem',
                 fontWeight: 'bold'
-            }}>MOST POPULAR</span>
+            }}>FEATURED</span>
         )}
         <h3 style={{ marginBottom: 'var(--spacing-sm)', fontSize: '1.5rem' }}>{title}</h3>
-        <div style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: 'var(--spacing-sm)' }}>
-            {price}<span style={{ fontSize: '1rem', fontWeight: 'normal' }}>/mo</span>
+        <div style={{ fontSize: '1.5rem', fontWeight: 'bold', marginBottom: 'var(--spacing-sm)', color: recommended ? 'inherit' : 'var(--accent-color)' }}>
+            {price}
         </div>
         <ul style={{ listStyle: 'none', marginBottom: 'var(--spacing-md)' }}>
             {features.map((feature, idx) => (
@@ -64,54 +64,53 @@ const PricingCard = ({ title, price, features, recommended }) => (
             borderRadius: 'var(--radius-sm)',
             fontWeight: 'bold',
             marginTop: 'auto'
-        }}>Choose Plan</button>
+        }}>{buttonText}</button>
     </div>
 );
 
 const Services = () => {
     return (
-        <section id="services-menu" style={{ padding: 'var(--spacing-xl) 0', backgroundColor: 'var(--bg-body)' }}>
+        <section id="brands" style={{ padding: 'var(--spacing-xl) 0', backgroundColor: 'var(--bg-body)' }}>
             <div className="container">
                 <div className="text-center" style={{ marginBottom: 'var(--spacing-lg)' }}>
-                    <h2 style={{ color: 'var(--primary-color)' }}>Our Menu</h2>
-                    <p style={{ color: 'var(--text-secondary)' }}>Restore your body and mind.</p>
+                    <h2 style={{ color: 'var(--primary-color)' }}>Our Brands</h2>
+                    <p style={{ color: 'var(--text-secondary)' }}>A comprehensive range of beauty services and career opportunities.</p>
                 </div>
 
-                <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 'var(--spacing-lg)', marginBottom: 'var(--spacing-xl)' }}>
-                    <div>
-                        <h3 style={{ marginBottom: 'var(--spacing-md)', borderBottom: '2px solid var(--accent-color)', display: 'inline-block' }}>Massages</h3>
-                        <ServiceItem name="Swedish Relaxation" description="Gentle full body massage" price="$90" duration="60 min" />
-                        <ServiceItem name="Deep Tissue" description="Targeted relief for chronic tension" price="$110" duration="60 min" />
-                        <ServiceItem name="Hot Stone Therapy" description="Heated stones for deep relaxation" price="$120" duration="75 min" />
-                    </div>
-                    <div>
-                        <h3 style={{ marginBottom: 'var(--spacing-md)', borderBottom: '2px solid var(--accent-color)', display: 'inline-block' }}>Facials & Skincare</h3>
-                        <ServiceItem name="Signature Radiance" description="Deep cleansing and hydration" price="$95" duration="60 min" />
-                        <ServiceItem name="Age-Defying Lift" description="Collagen boosting treatment" price="$130" duration="75 min" />
-                        <ServiceItem name="Acne Clarifying" description="Purifying treatment for clear skin" price="$85" duration="50 min" />
-                    </div>
-                </div>
-
-                <div className="text-center" style={{ marginBottom: 'var(--spacing-lg)' }}>
-                    <h2 style={{ color: 'var(--primary-color)' }}>Wellness Memberships</h2>
-                </div>
-
-                <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: 'var(--spacing-md)', maxWidth: '900px', margin: '0 auto' }}>
+                <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 'var(--spacing-md)' }}>
                     <PricingCard
-                        title="Essential"
-                        price="$79"
-                        features={['1 Massage or Facial per month', 'Access to relaxation lounge', '10% off retail products']}
+                        title="Eve Beauty Academy"
+                        price="Training"
+                        features={['Professional Courses', 'Skill Development', 'Certified Trainers']}
                     />
                     <PricingCard
-                        title="Premium"
-                        price="$149"
+                        title="Eve On Board"
+                        price="Spa"
                         recommended={true}
-                        features={['2 Treatements per month', 'Unlimited sauna access', '15% off retail products', 'Priority booking']}
+                        features={['Luxury Treatments', 'Corporate Packages', 'Mobile Spa']}
+                        buttonText="Book Now"
                     />
                     <PricingCard
-                        title="Ultimate"
-                        price="$299"
-                        features={['4 Treatments per month', 'Unlimited access to all facilities', '20% off retail products', 'Free guest pass monthly']}
+                        title="Milano"
+                        price="Style"
+                        features={['Hair Styling', 'Nail Bar', 'Beauty Essentials']}
+                    />
+                    <PricingCard
+                        title="Eve Luxury"
+                        price="Premium"
+                        features={['Exclusive Products', 'High-end Care', 'Personalized']}
+                    />
+                    <PricingCard
+                        title="Eve Recruitment"
+                        price="Careers"
+                        features={['Job Placement', 'Staffing Solutions', 'Talent Scouting']}
+                        buttonText="Find Talent"
+                    />
+                    <PricingCard
+                        title="ENB Supplies"
+                        price="Retail"
+                        features={['Professional Equipment', 'Salon Supplies', 'Bulk Orders']}
+                        buttonText="Shop Now"
                     />
                 </div>
             </div>
